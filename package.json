@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 9595 --strictPort",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --host 127.0.0.1 --port 9595 --strictPort"
+    "preview": "vite preview --host 127.0.0.1 --port 9595 --strictPort",
+    "build:pages": "tsc --noEmit && vite build --base=/database-lab-2/exercise-01/"
   },
   "dependencies": {
     "@fontsource-variable/vazirmatn": "^5.2.0",
